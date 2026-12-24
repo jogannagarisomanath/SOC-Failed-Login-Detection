@@ -1,0 +1,38 @@
+Detection Rule: Failed Login Detection
+
+1. Rule Name
+Failed Login Detection Rule
+
+2. Objective
+The objective is to detect multiple failed login attempts on a Windows system using Splunk
+
+3. Log Source
+- Operating System: Windows 11
+- Log Type: Windows Security Logs
+- Event ID: 4625
+- SIEM Tool: Splunk Enterprise
+
+4. Detection Condition
+If a user enters an incorrect password more than 5 times within 5 minutes, the activity is marked as suspicious.
+
+5. Detection Logic
+- Monitor Windows failed login events.
+- Identify repeated failed login attempts.
+- Count failed login attempts within 5 minutes.
+- Identify accounts and source IP addresses.
+- Flag suspicious login activity.
+
+6. Expected Result
+Splunk identifies accounts with more than 5 failed login attempts within 5 minutes.
+
+7. Security Risk
+Multiple failed login attempts may indicate a possible brute-force attack.
+
+8. Recommended Action
+- Investigate the user account.
+- Check the source IP address.
+- Review related login events.
+- Monitor further suspicious activity.
+
+9. Conclusion
+I practically monitored multiple failed login attempts using Splunk. I identified the exact time of each attempt and analyzed how many times the failed login activity occurred. This hands-on experience helped me understand Windows security log monitoring and investigation.

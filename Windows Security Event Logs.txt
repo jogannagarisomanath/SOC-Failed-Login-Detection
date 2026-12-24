@@ -1,0 +1,46 @@
+ Windows Security Event Logs
+
+1. Project Information
+Project: SOC Analyst L1 - Failed Login Detection
+
+Log Source: Windows Event Viewer
+
+Log Category: Windows Security Logs
+
+2. Event Information
+
+| Field | Example Value |
+
+| Event ID | 4625 |
+| Event Name | Failed Login |
+| Computer | LAPTOP-JF8E3BL4 |
+| Username | System
+| Logon Type | 2 |
+| Failure Reason | An Error occured during Logon |
+| Source IP | 192.168.1.10 |
+| Timestamp | 24-12-2026 14:01:55 |
+
+ 3. Event Description
+
+Event ID 4625 is generated when a Windows login attempt fails.
+
+ 4. Security Analysis
+
+A failed login event may happen because of:
+- Incorrect password
+- Unauthorized login attempt
+- Password guessing activity
+
+ 5. SOC Analyst Investigation
+
+A SOC Analyst should check:
+1. Username
+2. Source IP address
+3. Number of failed attempts
+4. Event timestamp
+5. Whether a successful login happened later
+
+ 6. Conclusion
+
+Windows Event ID 4625 helps SOC Analysts monitor failed authentication attempts and investigate suspicious login activity.
+

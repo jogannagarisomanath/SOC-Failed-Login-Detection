@@ -1,0 +1,41 @@
+Splunk SPL Queries – Failed Login Detection
+
+1. Project Information
+
+Tool:Splunk Enterprise
+
+Log Source: Windows Security Logs
+
+Event ID: 4625 – Failed Login
+
+Purpose: Detect and investigate failed login attempts.
+
+ 2. Query 1 – Find Failed Login Events
+
+index=* EventCode="4625" | table _time host source sourcetype
+
+
+3. Query 2 – Count Failed Login Attempts
+
+index=* EventCode="4625" | stats count by user
+
+
+ 4. Query 3 – Detect Multiple Failed Logins
+
+index=* EventCode=4625| stats count by user| where count > 5
+
+## 6. Query 5 – Count Failed Logins by Computer
+
+
+index=* EventCode="4625" | stats count by host
+
+ 7. SOC Analyst Investigation
+
+A SOC Analyst uses these queries 
+
+- Monitor failed login attempts.
+- Identify repeated authentication failures.
+- Check suspicious usernames.
+- Investigate possible brute-force activity.
+- Review successful logins after failed attempts.
+
