@@ -1,0 +1,47 @@
+SOC Failed Login Detection Using Splunk
+
+1. Project Overview
+This project focuses on detecting and investigating failed login attempts on a Windows system using Splunk Enterprise.
+
+2. Objective
+To generate failed login events by entering incorrect passwords on my Windows system and analyze those events using Splunk.
+
+3. Tools Used
+- Windows 11
+- Splunk Enterprise
+- Windows Event Viewer
+
+4. Event ID
+- Event ID 4625 – Failed Login Attempt
+
+5. Project Workflow
+1. Generated failed login events on my Windows system.
+2. Collected Windows Security Logs.
+3. Imported the logs into Splunk.
+4. Searched for failed login events.
+5. Analyzed the number of failed login attempts.
+6. Identified the date and time of each attempt.
+7. Created a detection rule for repeated failed logins.
+
+6. Practical Findings
+- Observed multiple failed login attempts.
+- Identified the number of failed login events.
+- Checked the exact time of each attempt.
+- Analyzed Windows Security Logs using Splunk.
+
+7. Learning Outcomes
+- Learned how Windows generates security logs.
+- Understood Event ID 4625.
+- Practiced log analysis using Splunk.
+- Learned to identify repeated failed login attempts.
+- Gained practical experience in security monitoring and investigation.
+
+8. Project Folder Structure
+- 01-Event-Logs
+- 02-Splunk-Queries
+- 03-Screenshots
+- 04-Investigation-Report
+- 05-Detection-Rules
+
+9. Conclusion
+Through this project, I gained practical experience in identifying which system generated the security events, understanding the host information, analyzing the source type, and checking the exact date and time of each event using Splunk. I also learned how to monitor and investigate Windows Security Logs in a SIEM environment.
